@@ -1,0 +1,76 @@
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+build/
+devel/
+dist/
+downloads/
+eggs/
+.eggs/
+*.egg-info/
+*.egg
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# Environment variables & API keys
+.env
+
+# Kaggle / IDE settings
+.kaggle/
+.vscode/
+.idea/
+
+# Large model weights & directories
+model/
+*.pt
+*.pth
+*.onnx
+*.engine
+*.tflite
+
+# Temporary / Scratch scripts & profiles
+scratch_profile.py
+
+# Planning & Dev notes
+implementation_plan.md
+plan.md
+
+
+# Outputs & Data
+data/
+outputs/
+runs/
+.cache/
+*.log
+
+# Screenshots & Image outputs
+*.png
+*.jpg
+*.jpeg
+
+# Media & Compressed archives
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+*.zip
+*.tar
+*.gz
+*.rar
+*.7z
+
+

@@ -1,0 +1,13 @@
+# ─── Core inference ────────────────────────────────────────────────────────────
+ultralytics>=8.4.0        # YOLO26 support (requires >=8.4)
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# ─── Phase 2: Tracking + Line counting ─────────────────────────────────────────
+supervision>=0.30.0       # ByteTrack wrapper + LineZone
+
+# ─── Dataset / Training utilities ──────────────────────────────────────────────
+roboflow                  # Download RF datasets in training notebook
+huggingface_hub>=1.0.0    # BMD-45 download script
+kaggle                    # Kaggle CLI + API
+PyYAML>=6.0               # data.yaml generation
